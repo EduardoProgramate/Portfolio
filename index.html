@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Eduardo Mendes Valgas - Desenvolvedor Frontend">
+    <title>Eduardo Mendes Valgas | Desenvolvedor Frontend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+    <!-- Canvas de Fundo -->
+    <canvas id="background-canvas"></canvas>
+    
+    <!-- Botão de Modo Claro/Escuro -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="theme-icon">☀️</span>
+    </button>
+
+    <div class="content">
+        <!-- Seção Hero -->
+        <section class="hero fade-in" id="inicio">
+            <div class="hero-content">
+                <div class="hero-image-container">
+                    <div class="hero-image">
+                        <img src="Foto de 👽.jpg" alt="Eduardo Mendes Valgas">
+                    </div>
+                </div>
+                <div class="hero-badge">Disponível para Estágio</div>
+                <h1 class="typing-effect">Eduardo Mendes Valgas</h1>
+                <p class="subtitle">Estudante de TI | Desenvolvedor Frontend</p>
+                <p class="hero-description">
+                    Criando experiências web modernas e funcionais
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/EduardoProgramate" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <span class="icon">⚡</span> GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/eduardo-mendes-valgas-2519b4380" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <span class="icon">💼</span> LinkedIn
+                    </a>
+                    <a href="#contato" class="social-link social-link-primary">
+                        <span class="icon">📧</span> Contato
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section class="about fade-in" id="sobre">
+            <div class="section-header">
+                <span class="section-number">01.</span>
+                <h2>Sobre Mim</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Olá! Sou <strong>Eduardo Mendes Valgas</strong>, estudante de TI na <strong>Cotemig</strong>, 
+                        a escola mais renomada do Brasil em Tecnologia da Informação. Estudo há 1 ano e venho 
+                        desenvolvendo minhas habilidades em desenvolvimento web frontend.
+                    </p>
+                    <p>
+                        Durante este ano, aprendi os fundamentos do desenvolvimento web com <strong>HTML, CSS e JavaScript</strong>, 
+                        além de conhecimentos básicos em banco de dados com <strong>MySQL</strong>. Utilizo o 
+                        <strong> Visual Studio Code</strong> como minha principal ferramenta de desenvolvimento.
+                    </p>
+                    <p>
+                        Ano que vem vou expandir meus conhecimentos aprendendo <strong>Python</strong>, <strong>Redes</strong> 
+                        e uma matéria chamada <strong>Hack</strong>. Estou em busca de uma oportunidade de estágio para 
+                        aplicar meus conhecimentos e continuar aprendendo na prática.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">Ano de Estudo</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Projetos Práticos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedicação</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Habilidades -->
+        <section class="skills fade-in" id="habilidades">
+            <div class="section-header">
+                <span class="section-number">02.</span>
+                <h2>Habilidades</h2>
+            </div>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill">HTML5</div>
+                        <div class="skill">CSS3</div>
+                        <div class="skill">JavaScript</div>
+                        <div class="skill">Design Responsivo</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Banco de Dados</h3>
+                    <div class="skills-grid">
+                        <div class="skill">MySQL (Básico)</div>
+                        <div class="skill">Modelagem de Dados</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Ferramentas & Conceitos</h3>
+                    <div class="skills-grid">
+                        <div class="skill">Visual Studio Code</div>
+                        <div class="skill">Lógica de Programação</div>
+                        <div class="skill">Git & GitHub</div>
+                        <div class="skill">Debugging</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Em Breve (2025)</h3>
+                    <div class="skills-grid">
+                        <div class="skill skill-future">Python</div>
+                        <div class="skill skill-future">Redes</div>
+                        <div class="skill skill-future">Segurança (Hack)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Projetos -->
+        <section class="projects fade-in" id="projetos">
+            <div class="section-header">
+                <span class="section-number">03.</span>
+                <h2>Projetos em Destaque</h2>
+            </div>
+            <div class="project-grid" id="projectGrid">
+                <!-- Projetos serão inseridos via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section class="contact fade-in" id="contato">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2>Entre em Contato</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos trabalhar juntos?</h3>
+                    <p>
+                        Estou em busca de oportunidades de estágio para aplicar meus conhecimentos 
+                        e continuar aprendendo. Entre em contato comigo!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>dinaymendes@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <strong>Telefone</strong>
+                                <p>(31) 99613-1514</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🎓</span>
+                            <div>
+                                <strong>Instituição</strong>
+                                <p>Cotemig - Belo Horizonte, MG</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefone">Telefone *</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 98765-4321" maxlength="15" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Conte-me sobre seu projeto..." rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Eduardo Mendes Valgas</h3>
+                <p>Estudante de TI na Cotemig, em busca de oportunidades de estágio em desenvolvimento frontend.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contato</h4>
+                <ul>
+                    <li>📧 dinaymendes@gmail.com</li>
+                    <li>📱 (31) 99613-1514</li>
+                    <li>🎓 Cotemig - BH, MG</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <div class="footer-social">
+                    <a href="https://github.com/EduardoProgramate" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/eduardo-mendes-valgas-2519b4380" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:dinaymendes@gmail.com">Email</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Eduardo Mendes Valgas. Todos os direitos reservados.</p>
+            <p>Desenvolvido com 💜 e muito ☕</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Projeto -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content" id="modalContent">
+            <button class="modal-close" id="modalClose">✕</button>
+            <h2 id="modalTitle"></h2>
+            <p class="modal-description" id="modalDescription"></p>
+            <div class="modal-tech">
+                <h4>Tecnologias utilizadas:</h4>
+                <div class="modal-tags" id="modalTags"></div>
+            </div>
+            <div class="modal-actions">
+                <button class="modal-button">Ver Demo</button>
+                <button class="modal-button modal-button-secondary">Ver Código</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
